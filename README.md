@@ -1,18 +1,17 @@
 ## EasyInstall
 
-![Texto alternativo](https://i.ibb.co/9kM2dWB4/Screenshot-2026-05-12-164150.png)
+![EasyInstall main window](https://i.ibb.co/9kM2dWB4/Screenshot-2026-05-12-164150.png)
 
-Esse programa que fiz tem o objetivo de facilitar a vida de um Analista de TI que constantemente precisa de ferramentas Windows, Instalar programas, e dar manutenção para máquina Windows 11 recém formatas.
-Útil para instalar vários programas ao mesmo tempo.
+A post-install toolbox for Windows 11, made for IT technicians who keep setting up and maintaining freshly formatted machines. It installs many programs at once and bundles common maintenance tools in one window.
 
-## Como utilizar❓
-**Faça download do script em Releases, caso o arquivo vá para a pasta Downloads, execute:**  
-   - **Apenas Windows 11**: 🚀
-     ```
-     irm https://raw.githubusercontent.com/gabrielmf1998/Easyinstall/main/Easyinstall.ps1 | iex
-     ```
+## How to use ❓
+**Open PowerShell and run** (Windows 11 only): 🚀
+```
+irm https://raw.githubusercontent.com/Kxinha/Easyinstall/main/Easyinstall.ps1 | iex
+```
+You can also download the script from [Releases](https://github.com/Kxinha/Easyinstall/releases) and run it locally.
 
-### Que programas ele possui❓
+### Which programs does it install? ❓
 - 7-Zip
 - VLC
 - MSI Afterburner
@@ -23,32 +22,30 @@ Esse programa que fiz tem o objetivo de facilitar a vida de um Analista de TI qu
 - Telegram
 - PowerShell 7+
 
-### Ele instala launchers de Games também❓
-### Sim (a pedido de amigos) ❤️
+### Game launchers too? ❓
+Yes (friends asked for it) ❤️
 - Steam
-- HoyoPlay
+- HoYoPlay
 - Riot Client
 - Epic Games
 
-### Que ferramentas ele tem❓
-- Testa o IPV6 (Garante que o usuário tem tanto na máquina quanto na rede IPV6 para navegar e abrir serviços de rede)
-- [VS AIO](https://github.com/abbodi1406/vcredist)
-- [Ativador MSA **Windows/Office**](https://github.com/massgravel/Microsoft-Activation-Scripts)
+### Which tools does it include? ❓
+- IPv6 test (checks that both the machine and the network have working IPv6)
+- [VS AIO](https://github.com/abbodi1406/vcredist) (all Visual C++ runtimes)
+- [Microsoft Activation Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts)
 - [Winhance](https://github.com/memstechtips/Winhance)
-- Sincronizar Horario NTP (Já ajusta com o ip do NIC Brasil)
-- Ativar TRIM
-- Desativar Recall
-- Desativar Hibernação/Economia de Energia
-- [CTT Winutil](https://github.com/ChrisTitusTech/winutil)
-- Ferrametas Nativas do Windows
-- Drivers GPU
-- DDUCleanUpNvidia
-- Desabilitar Gaming Features (Arruma Problemas no game Vrchat)
-- Remover IA/Bloatware W11 (Em faze de Testes, mas pode utilizar e validar se removeu tudo)
-  
+- NTP time sync (preset to NIC.br, Brazil)
+- Enable TRIM
+- Disable Recall
+- Disable hibernation / power saving
+- [Chris Titus Tech WinUtil](https://github.com/ChrisTitusTech/winutil)
+- Shortcuts to native Windows tools
+- GPU drivers
+- DDU clean-up for NVIDIA
+- Disable gaming features (fixes issues in VRChat)
+- Remove AI features and bloatware from Windows 11 (experimental: check afterwards that everything was removed)
 
-### Conformidade e Compatibilidade
+### Compatibility
 
-- Scripts escritos em PowerShell 5.1
-- Somente Windows 11, a versão anterior (1.5) funcionava no Windows 10 caso tenha interesse.
-
+- Written in PowerShell 5.1
+- Windows 11 only. The previous version (1.5) also works on Windows 10.
