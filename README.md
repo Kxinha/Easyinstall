@@ -9,7 +9,6 @@ A post-install toolbox for Windows 11, made for IT technicians who keep setting 
 ```
 irm https://raw.githubusercontent.com/Kxinha/Easyinstall/main/Easyinstall.ps1 | iex
 ```
-You can also download the script from [Releases](https://github.com/Kxinha/Easyinstall/releases) and run it locally.
 
 ### Which programs does it install? ❓
 - 7-Zip
