@@ -1,7 +1,7 @@
 #requires -Version 5.1
 
 param(
-    [string]$Repository = 'gabrielmf1998/Easyinstall',
+    [string]$Repository = 'Kxinha/Easyinstall',
     [string]$Branch = 'main'
 )
 
